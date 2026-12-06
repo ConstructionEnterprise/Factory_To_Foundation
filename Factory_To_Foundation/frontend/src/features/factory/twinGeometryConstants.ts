@@ -5,7 +5,7 @@
  * `pyvista_render.py`'s `draw_*`/`render_*` functions build the twin's own
  * reference viewport from. Every number here was read directly off that
  * file during the Step 0 investigation, not estimated or re-derived. All
- * units are meters, matching the twin's own coordinate system.
+ * units are FEET (Joshua's ruling, 2026-12-06: CE measures in feet - the twin's values were always meant as feet and the meter registration was the bug; numbers unchanged), matching the twin's own coordinate system.
  *
  * The twin's Python code is Z-up (z = height, matching PyVista's
  * convention); three.js is Y-up. `toThree()` is the one place that

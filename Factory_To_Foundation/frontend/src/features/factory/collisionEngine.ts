@@ -2,7 +2,7 @@ import type { Vec3 } from "./twinGeometryConstants";
 
 /**
  * Real geometric collision math for the twin's primitive shapes, in twin
- * space (z-up, meters). Hand-rolled rather than a mesh-BVH library
+ * space (z-up, feet). Hand-rolled rather than a mesh-BVH library
  * because every collision-relevant shape in the scene is a closed-form
  * primitive (axis-aligned or y-rotated box, line segment, cylinder) —
  * primitive-vs-primitive tests are EXACT for these where a
@@ -73,7 +73,7 @@ export function yRotAxes(uDir: Vec3, nDir: Vec3): [Vec3, Vec3, Vec3] {
 
 export type PrimContact = {
   intersecting: boolean;
-  /** Meters. If intersecting: exact penetration depth. If separated: exact distance for segment-involving pairs, undefined for box-box (SAT can't give a real one). */
+  /** Feet. If intersecting: exact penetration depth. If separated: exact distance for segment-involving pairs, undefined for box-box (SAT can't give a real one). */
   metric?: number;
 };
 

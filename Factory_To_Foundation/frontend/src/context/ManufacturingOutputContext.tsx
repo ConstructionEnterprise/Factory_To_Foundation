@@ -113,7 +113,7 @@ export type InstructionStep = {
  */
 export type ElementSpec = {
   name: string;
-  /** Real measured bounding-box size in meters — undefined only when the node truly has no geometry (then it isn't fabricatable and shouldn't reach generation anyway). */
+  /** Real measured bounding-box size in feet — undefined only when the node truly has no geometry (then it isn't fabricatable and shouldn't reach generation anyway). */
   dims?: { x: number; y: number; z: number };
   /** Real thinnest-axis classification from orientationForNode — "elevation" = wall-shaped, "plan" = floor/ceiling-shaped. */
   orientationKind?: "plan" | "elevation";
